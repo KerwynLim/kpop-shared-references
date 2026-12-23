@@ -30,6 +30,117 @@
       "references": 56,
       "added": "2026-11-15",
       "contributor": "KerwynLim"
+    },
+    {
+      "id": "23ae1c80887fee5f",
+      "title": "BoA, EVAN, JISOO, Minnie, Miyeon, Soyeon, XngHan&Xoul",
+      "file": "packs/23ae1c80887fee5f.sbmpack",
+      "sha256": "1c6693403ad6055b17adf0670c219dd1ebc708e7e64e2ce1ed92f57833934d5b",
+      "bytes": 1832256,
+      "groups": [
+        "BoA",
+        "EVAN",
+        "JISOO",
+        "Minnie",
+        "Miyeon",
+        "Soyeon",
+        "XngHan&Xoul"
+      ],
+      "members": 7,
+      "references": 64,
+      "added": "2026-12-23",
+      "contributor": "KerwynLim"
+    },
+    {
+      "id": "3daa56d314542493",
+      "title": "Baby DONT Cry, BOYNEXTDOOR, CL, CORTIS, ITZY, KiiiKiii, Nayeon, NCT 127, NCT WISH, RIIZE, SHINee, T-",
+      "file": "packs/3daa56d314542493.sbmpack",
+      "sha256": "70fd3ff4322d190094bf43d0e92d8ba2c0464e32b188fae2bb391abf0eba5f62",
+      "bytes": 19958143,
+      "groups": [
+        "Baby DONT Cry",
+        "BOYNEXTDOOR",
+        "CL",
+        "CORTIS",
+        "ITZY",
+        "KiiiKiii",
+        "Nayeon",
+        "NCT 127",
+        "NCT WISH",
+        "RIIZE",
+        "SHINee",
+        "T-ARA",
+        "ZEROBASEONE",
+        "미야오"
+      ],
+      "members": 63,
+      "references": 757,
+      "added": "2026-12-23",
+      "contributor": "KerwynLim"
+    },
+    {
+      "id": "9e20bdd8f437c2ae",
+      "title": "BABYMONSTER, ENHYPEN, Ive, Izna, KickFlip, LE SSERAFIM, NEXZ, NMIXX, TOMORROW X TOGETHER, TWS, U-KNO",
+      "file": "packs/9e20bdd8f437c2ae.sbmpack",
+      "sha256": "da32c624db156232cd9eb884536f46028cc9090544831851ea58fe36ea362508",
+      "bytes": 21635333,
+      "groups": [
+        "BABYMONSTER",
+        "ENHYPEN",
+        "Ive",
+        "Izna",
+        "KickFlip",
+        "LE SSERAFIM",
+        "NEXZ",
+        "NMIXX",
+        "TOMORROW X TOGETHER",
+        "TWS",
+        "U-KNOW",
+        "리센느"
+      ],
+      "members": 63,
+      "references": 808,
+      "added": "2026-12-23",
+      "contributor": "KerwynLim"
+    },
+    {
+      "id": "2e27fa6eb40dc986",
+      "title": "A2O SOUL, ALPHA DRIVE ONE, ATEEZ, Hearts2Hearts, IDID, Stray Kids, TREASURE, TUIDE",
+      "file": "packs/2e27fa6eb40dc986.sbmpack",
+      "sha256": "38b526a5517322fbdd8f6f9eb77dfe4c0bdbf1954bf0d7d823489dfb02872464",
+      "bytes": 21737118,
+      "groups": [
+        "A2O SOUL",
+        "ALPHA DRIVE ONE",
+        "ATEEZ",
+        "Hearts2Hearts",
+        "IDID",
+        "Stray Kids",
+        "TREASURE",
+        "TUIDE"
+      ],
+      "members": 71,
+      "references": 780,
+      "added": "2026-12-23",
+      "contributor": "KerwynLim"
+    },
+    {
+      "id": "92c8c9111d113845",
+      "title": "&TEAM, A2O LITE, ADP, xikers, 트리플에스",
+      "file": "packs/92c8c9111d113845.sbmpack",
+      "sha256": "de5a3a12ca2ccb170e783b42bfbfbb9cec7d9f41801c62affb0e038ca5f38099",
+      "bytes": 21939391,
+      "groups": [
+        "&TEAM",
+        "A2O LITE",
+        "ADP",
+        "xikers",
+        "트리플에스"
+      ],
+      "members": 57,
+      "references": 750,
+      "added": "2026-12-23",
+      "contributor": "KerwynLim"
     }
   ]
 }
