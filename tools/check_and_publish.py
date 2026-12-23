@@ -44,7 +44,7 @@ RESERVED = {"CON", "PRN", "AUX", "NUL", *(f"COM{i}" for i in range(1, 10)),
             *(f"LPT{i}" for i in range(1, 10))}
 TEMPLATE_TITLE = "Group name — what's in it"   # the form's example title, left as is
 ATTACHMENT = re.compile(r"https://github\.com/(?:user-attachments/files/\d+/|[\w.-]+/[\w.-]+/files/\d+/)"
-                        r"[^\s)\]>\"']+?\.zip")
+                        r"[^\s\]>\"']+?\.zip")        # brackets allowed: "My references (1 of 5).zip"
 
 
 def ok_name(name) -> bool:
