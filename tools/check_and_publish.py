@@ -226,7 +226,8 @@ def main() -> int:
             continue
         with zipfile.ZipFile(io.BytesIO(pack)) as z:
             groups = [g["name"] for g in json.loads(z.read("manifest.json"))["groups"]]
-        name = title if title and title != TEMPLATE_TITLE else ", ".join(groups)[:100]
+        # several files in one contribution (the app cuts big ones into parts): each is named after its groups
+        name = title if title and title != TEMPLATE_TITLE and len(urls) == 1 else ", ".join(groups)[:100]
         publish(pack, name, user, groups, counts)
         published += 1
         report.append(f"**{name}**: added — {counts[0]} group(s), {counts[1]} member(s), "

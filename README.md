@@ -10,9 +10,10 @@ reference photos are never changed or removed. Offline (the default) never conne
 
 ## Contribute
 1. Sort by Member: **Settings → Shared references → Contribute Your References…** — pick the
-   groups, save the `.zip`.
+   groups, save the `.zip`. Big contributions are saved as several files of up to 25 MB each
+   (GitHub's limit), each group whole in one file.
 2. [Open a contribution](https://github.com/KerwynLim/kpop-shared-references/issues/new?template=contribute.yml),
-   drag the `.zip` in, submit.
+   drag the `.zip` in (all of them, up to 5), submit.
 
 A robot checks it within minutes and adds it for everyone. It keeps only valid files and
 names, and only pictures that contain the labelled face; it removes everything else, including

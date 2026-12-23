@@ -14,7 +14,7 @@ body:
     id: pack
     attributes:
       label: Your references (.zip)
-      description: Drag the .zip here. Up to 25 MB — if it's bigger, contribute one group at a time.
+      description: Drag the .zip here. If the app saved several files (it cuts big contributions into parts of up to 25 MB), drag them all in — up to 5.
     validations:
       required: true
   - type: checkboxes
